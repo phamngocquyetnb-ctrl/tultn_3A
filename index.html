@@ -208,7 +208,12 @@
       width: 100%;
     }
 
-    /* Đồng bộ hiển thị & xuống dòng chữ cho Tab Tổ chuyên môn Khối 3 */
+    /* Đồng bộ đều cả ô trên dưới & xuống dòng chữ cho Tab Tổ chuyên môn Khối 3 */
+    #pane-grade3 {
+      width: 100%;
+      max-width: 100%;
+      margin: 0 auto;
+    }
     #pane-grade3 .box {
       background: var(--card);
       border: 1px solid var(--border);
@@ -238,17 +243,42 @@
     }
     #pane-grade3 .stat-row {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 10px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
       margin-bottom: 4px;
+      align-items: stretch;
+    }
+    @media (max-width: 960px) {
+      #pane-grade3 .stat-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 560px) {
+      #pane-grade3 .stat-row {
+        grid-template-columns: 1fr;
+      }
     }
     #pane-grade3 .stat-tile {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
       min-width: 0;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
     #pane-grade3 .st-lbl,
     #pane-grade3 .st-val {
       white-space: normal;
       word-break: break-word;
+    }
+    #pane-grade3 .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 12px;
     }
     #pane-grade3 table {
       width: 100%;
@@ -895,6 +925,8 @@
         <div><strong>SĐT / Zalo:</strong> 0917.528.444</div>
         <div><strong>Email:</strong> lethingoctu2404@gmail.com</div>
         <div><strong>Nhiệm vụ giảng dạy:</strong> Tiếng Việt, Toán, Đọc sách, HĐTN, CC - HĐTN, HĐTN-SHTT, TD buổi sáng & đầu giờ</div>
+        <div style="margin-top:6px;"><strong>Nhiệm vụ trọng tâm:</strong> Xây dựng & thực hiện kế hoạch giáo dục, kế hoạch bài dạy lớp 3A; chủ nhiệm lớp 3A, đánh giá HS theo TT27, cập nhật EDOC / EDUI / CSDL ngành / Học bạ số & ứng dụng CNTT trong dạy học.</div>
+        <div style="margin-top:6px;"><strong>Nhiệm vụ của Tổ chuyên môn Khối 3:</strong> Chủ trì sinh hoạt tổ chuyên môn Khối 3, dạy & dự giờ chuyên đề, đổi mới phương pháp dạy học & kiểm tra đánh giá, rà soát hồ sơ chuyên môn & chất lượng học tập toàn Khối 3, phối hợp liên môn & hoạt động trải nghiệm.</div>
       </div>
       <div style="font-size:13px;font-weight:800;margin-bottom:6px;color:#ea580c;">Tiến độ công việc hiện tại</div>
       <div id="profileProgressBox" style="margin-bottom:12px;"></div>
