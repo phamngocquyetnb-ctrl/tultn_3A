@@ -207,6 +207,151 @@
     #pane-grade3 .st-lbl,
     #pane-grade3 .st-val { white-space: normal; word-break: break-word; }
 
+  
+    /* Đồng bộ khung & căn chỉnh tab Tổ chuyên môn Khối 3 bằng với phần trên */
+    #pane-grade3,
+    #pane-grade3 .box,
+    #pane-grade3 .section-head,
+    #pane-grade3 .stat-row,
+    #pane-grade3 .table-wrap {
+      width: 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+    #pane-grade3 .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    #pane-grade3 .section-head > div {
+      flex: 1 1 340px;
+      min-width: 0;
+    }
+    #pane-grade3 .section-head h2,
+    #pane-grade3 .section-head p {
+      white-space: normal;
+      word-break: break-word;
+      overflow-wrap: break-word;
+    }
+    #pane-grade3 .stat-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(170px, 1fr));
+      gap: 10px;
+      margin-bottom: 4px;
+    }
+    @media (max-width: 960px) {
+      #pane-grade3 .stat-row {
+        grid-template-columns: repeat(2, minmax(140px, 1fr));
+      }
+    }
+    @media (max-width: 560px) {
+      #pane-grade3 .stat-row {
+        grid-template-columns: 1fr;
+      }
+    }
+    #pane-grade3 table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: auto;
+    }
+    #pane-grade3 th,
+    #pane-grade3 td {
+      white-space: normal;
+      word-break: break-word;
+      overflow-wrap: break-word;
+      vertical-align: middle;
+    }
+    #pane-grade3 td:last-child {
+      white-space: nowrap;
+    }
+
+  
+    /* Đảm bảo phần Tab Tổ chuyên môn Khối 3 đồng bộ hoàn toàn với phần trên (.top-alert & .main-header) */
+    #pane-grade3 {
+      width: 100%;
+      margin: 0 auto;
+    }
+    #pane-grade3 .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      padding: 14px 18px;
+      margin-bottom: 14px;
+      width: 100%;
+    }
+    #pane-grade3 .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    #pane-grade3 .section-head > div {
+      flex: 1 1 320px;
+      min-width: 0;
+    }
+    #pane-grade3 .section-head h2 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+      white-space: normal;
+      word-break: break-word;
+    }
+    #pane-grade3 .section-head p {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+      white-space: normal;
+      word-break: break-word;
+    }
+    #pane-grade3 .stat-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin-bottom: 4px;
+    }
+    #pane-grade3 .stat-tile {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      min-width: 0;
+    }
+    #pane-grade3 .st-lbl,
+    #pane-grade3 .st-val {
+      white-space: normal;
+      word-break: break-word;
+    }
+    #pane-grade3 .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    #pane-grade3 table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      table-layout: auto;
+    }
+    #pane-grade3 th,
+    #pane-grade3 td {
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      white-space: normal;
+      word-break: break-word;
+      overflow-wrap: break-word;
+      vertical-align: middle;
+    }
+    #pane-grade3 td:last-child {
+      white-space: nowrap;
+    }
+
     </style>
 </head>
 <body>
