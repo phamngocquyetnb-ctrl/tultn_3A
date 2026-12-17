@@ -192,7 +192,22 @@
       .hero-grid, .bottom-3col { grid-template-columns: 1fr; }
       .day-strip, .tkb-grid { grid-template-columns: 105px repeat(5, minmax(120px, 1fr)); overflow-x: auto; }
     }
-  </style>
+
+    /* Tab Tổ chuyên môn Khối 3: Cho phép chữ xuống dòng tự nhiên, hiển thị đồng bộ các tab khác */
+    #pane-grade3 .box { width: 100%; }
+    #pane-grade3 .section-head > div { flex: 1 1 320px; min-width: 0; }
+    #pane-grade3 .section-head h2,
+    #pane-grade3 .section-head p { white-space: normal; word-break: break-word; overflow-wrap: anywhere; }
+    #pane-grade3 .table-wrap { width: 100%; }
+    #pane-grade3 table { width: 100%; table-layout: auto; }
+    #pane-grade3 th,
+    #pane-grade3 td { white-space: normal; word-break: break-word; overflow-wrap: anywhere; vertical-align: middle; }
+    #pane-grade3 td:last-child { white-space: nowrap; }
+    #pane-grade3 .stat-tile { min-width: 0; }
+    #pane-grade3 .st-lbl,
+    #pane-grade3 .st-val { white-space: normal; word-break: break-word; }
+
+    </style>
 </head>
 <body>
   <div class="wrap">
@@ -224,7 +239,7 @@
 
         <nav class="nav-pills">
           <button class="nav-btn active" data-pane="overview" onclick="switchPane('overview')">Tổng quan & TKB</button>
-          <button class="nav-btn" data-pane="class" onclick="switchPane('class')">Lớp 1C & Điểm danh</button>
+          <button class="nav-btn" data-pane="class" onclick="switchPane('class')">Lớp 3A & Điểm danh</button>
           <button class="nav-btn" data-pane="tasks" onclick="switchPane('tasks')">Kế hoạch & Công việc</button>
           <button class="nav-btn" data-pane="grade3" onclick="switchPane('grade3')">Tổ chuyên môn Khối 3</button>
           <button class="nav-btn" data-pane="fees" onclick="switchPane('fees')">Các khoản thu</button>
