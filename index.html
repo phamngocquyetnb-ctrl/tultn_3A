@@ -193,6 +193,23 @@
       .day-strip, .tkb-grid { grid-template-columns: 105px repeat(5, minmax(120px, 1fr)); overflow-x: auto; }
     }
 
+    /* Đảm bảo kích thước khung & chữ đồng đều giữa phần trên và phần dưới */
+    .wrap {
+      width: 100%;
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 14px 18px 48px;
+    }
+    .top-alert,
+    .main-header,
+    .tab-pane > .box,
+    .tab-pane > section {
+      width: 100%;
+      max-width: 100%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
     /* Căn giữa chữ trong các ô Thời khóa biểu */
     .time-slot-card {
       text-align: center;
@@ -209,11 +226,6 @@
     }
 
     /* Đồng bộ đều cả ô trên dưới & xuống dòng chữ cho Tab Tổ chuyên môn Khối 3 */
-    #pane-grade3 {
-      width: 100%;
-      max-width: 100%;
-      margin: 0 auto;
-    }
     #pane-grade3 .box {
       background: var(--card);
       border: 1px solid var(--border);
@@ -235,11 +247,19 @@
       flex: 1 1 320px;
       min-width: 0;
     }
-    #pane-grade3 .section-head h2,
-    #pane-grade3 .section-head p {
+    #pane-grade3 .section-head h2 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
       white-space: normal;
       word-break: break-word;
-      overflow-wrap: break-word;
+    }
+    #pane-grade3 .section-head p {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+      white-space: normal;
+      word-break: break-word;
     }
     #pane-grade3 .stat-row {
       display: grid;
